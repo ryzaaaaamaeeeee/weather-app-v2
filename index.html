@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form class="weatherform">
+        <input type="text" class="cityInput" placeholder="Enter City">
+        <button type="submit">Get Weather</button>
+    </form>
+    
+    <button class="locationBtn" type="button">Use my location</button>
+
+    <div class="spinner" style="display: none"></div>
+
+    <div class="searchHistory"></div>
+
+    <div class="card" style="display: none">
+        <button class="toggleUnitBtn" type="button">Switch to °F</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
