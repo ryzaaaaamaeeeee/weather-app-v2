@@ -4,12 +4,6 @@ An upgraded weather app built with vanilla HTML, CSS, and JavaScript. Get real-t
 
 ---
 
-## 🚀 Live Demo
-
-> **[Check the weather here!](https://ryzaaaaamaeeeee.github.io/weather-app-v2/)**
-
----
-
 ## 📸 Features
 
 - 🔍 **Search by city** — get real-time weather instantly
